@@ -2,7 +2,7 @@
 # Kotlin matches the JVM family pin (guard-core-jvm).
 
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 coroutines = "1.11.0"
 spotless = "8.12.0"
 detekt = "1.23.8"
