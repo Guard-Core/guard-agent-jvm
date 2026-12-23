@@ -7,7 +7,8 @@ coroutines = "1.11.0"
 spotless = "8.12.0"
 detekt = "1.23.8"
 lettuce = "6.9.0.RELEASE"
-netty = "4.2.21.Final"
+netty = "4.2.22.Final"
+reactor = "3.8.10"
 guardCore = "4.4.0"
 
 [libraries]
@@ -16,6 +17,7 @@ kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotl
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
 lettuce-core = { module = "io.lettuce:lettuce-core", version.ref = "lettuce" }
 netty-bom = { module = "io.netty:netty-bom", version.ref = "netty" }
+reactor-core = { module = "io.projectreactor:reactor-core", version.ref = "reactor" }
 # The engine facade (groupId com.guard-core, the Central Portal namespace): substituted with the pinned
 # guard-core-jvm includeBuild checkout (settings.gradle.kts). Compile-only in
 # main: only the AgentHandlerProtocol sink contract is referenced, and the Go
