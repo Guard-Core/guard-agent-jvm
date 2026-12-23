@@ -40,6 +40,7 @@ dependencies {
   // is the same major line the guard-core-jvm engine uses).
   implementation(libs.lettuce.core)
   implementation(platform(libs.netty.bom))
+  constraints { implementation(libs.reactor.core) { because("Lettuce pulls in reactor-core 3.6, which has open advisories and no fixed release before 3.8.7") } }
 
   // The facade sink contract (AgentHandlerProtocol): compile-only so the
   // published artifact stays transitive-free, mirroring the engine-free Go
